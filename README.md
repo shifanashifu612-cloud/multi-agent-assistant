@@ -29,7 +29,7 @@ project, using three cooperating LLM agents orchestrated with LangGraph.
 
 ```bash
 # 1. Clone / open the project folder in VS Code
-cd multi_agent_coding_assistant
+cd multi_agent_coding_assistants
 
 # 2. Create and activate a virtual environment
 python3 -m venv .venv
