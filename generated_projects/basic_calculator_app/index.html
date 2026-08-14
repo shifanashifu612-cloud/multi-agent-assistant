@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator" role="application" aria-labelledby="calc-title">
+        <h1 id="calc-title">Basic Calculator</h1>
+        <div class="inputs">
+            <label for="operand1">Operand 1:</label>
+            <input type="number" id="operand1" placeholder="0" aria-label="First operand" />
+            <label for="operand2">Operand 2:</label>
+            <input type="number" id="operand2" placeholder="0" aria-label="Second operand" />
+        </div>
+        <div class="buttons">
+            <button id="addBtn" type="button">Add</button>
+            <button id="subtractBtn" type="button">Subtract</button>
+            <button id="multiplyBtn" type="button">Multiply</button>
+            <button id="divideBtn" type="button">Divide</button>
+            <button id="clearBtn" type="button">Clear</button>
+        </div>
+        <div class="result" aria-live="polite">
+            <strong>Result:</strong> <span id="result">—</span>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+/*
+ * static/style.css
+ * Stylesheet for the Basic Calculator web app.
+ * Provides a clean, responsive layout using modern CSS (Flexbox, media queries).
+ */
+
+/* Reset some basic elements */
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Main calculator container */
+.calculator {
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    max-width: 420px;
+    width: 90%;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.calculator h1 {
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+    color: #2c3e50;
+}
+
+/* Input rows */
+.inputs {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+}
+
+.inputs label {
+    margin-bottom: 0.3rem;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.inputs input {
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    font-size: 1rem;
+    border: 1px solid #ccd0d5;
+    border-radius: 4px;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease-in-out;
+}
+
+.inputs input:focus {
+    outline: none;
+    border-color: #3b82f6; /* blue-500 */
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+/* Operation buttons */
+.operations {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.op-btn {
+    flex: 1 1 calc(50% - 0.75rem);
+    min-width: 120px;
+    padding: 0.6rem 0.4rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #ffffff;
+    background-color: #3b82f6; /* blue-500 */
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.op-btn:hover {
+    background-color: #2563eb; /* blue-600 */
+}
+
+.op-btn:active {
+    transform: translateY(1px);
+}
+
+/* Result display */
+.result {
+    font-size: 1.1rem;
+    margin-top: 0.5rem;
+    color: #2c3e50;
+}
+
+.result strong {
+    font-weight: 600;
+}
+
+#result {
+    font-weight: 700;
+    color: #111827; /* gray-900 */
+    margin-left: 0.3rem;
+}
+
+/* Error message */
+#error {
+    margin-top: 0.75rem;
+    font-size: 0.95rem;
+    color: #dc2626; /* red-600 */
+}
+
+/* Responsive adjustments */
+@media (min-width: 600px) {
+    .op-btn {
+        flex: 1 1 calc(25% - 0.75rem);
+    }
+}
+
+@media (max-width: 350px) {
+    .calculator {
+        padding: 1.5rem;
+    }
+    .op-btn {
+        flex: 1 1 100%;
+    }
+}

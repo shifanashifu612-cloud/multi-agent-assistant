@@ -1,0 +1,165 @@
+/*
+ * style.css
+ * Basic Calculator App – UI styling
+ * -------------------------------------------------
+ * This stylesheet provides a clean, responsive layout for the
+ * calculator UI defined in index.html. It focuses on accessibility,
+ * readability, and a modern look while keeping the CSS lightweight.
+ */
+
+/* -------------------------------------------------
+ * Global reset & base styles
+ * ------------------------------------------------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  line-height: 1.5;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+/* -------------------------------------------------
+ * Calculator container
+ * ------------------------------------------------- */
+.calculator {
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  max-width: 360px;
+  width: 100%;
+  padding: 1.5rem;
+}
+
+.calculator h1 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  text-align: center;
+  color: #222;
+}
+
+/* -------------------------------------------------
+ * Input fields
+ * ------------------------------------------------- */
+.inputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem 1rem;
+  margin-bottom: 1rem;
+  align-items: center;
+}
+
+.inputs label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.inputs input[type="number"] {
+  width: 100%;
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.inputs input[type="number"]:focus {
+  outline: none;
+  border-color: #0066ff;
+  box-shadow: 0 0 0 3px rgba(0, 102, 255, 0.2);
+}
+
+/* -------------------------------------------------
+ * Buttons
+ * ------------------------------------------------- */
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.buttons button {
+  flex: 1 1 45%;
+  padding: 0.6rem 0.4rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background-color: #0066ff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+/* Specific button colors */
+#addBtn { background-color: #28a745; }
+#subtractBtn { background-color: #dc3545; }
+#multiplyBtn { background-color: #fd7e14; }
+#divideBtn { background-color: #17a2b8; }
+#clearBtn { background-color: #6c757d; }
+
+.buttons button:hover {
+  filter: brightness(1.1);
+}
+
+.buttons button:active {
+  transform: translateY(1px);
+}
+
+.buttons button:focus {
+  outline: 2px solid #fff;
+  outline-offset: -2px;
+  box-shadow: 0 0 0 3px rgba(0, 102, 255, 0.3);
+}
+
+/* -------------------------------------------------
+ * Result display
+ * ------------------------------------------------- */
+.result {
+  font-size: 1.1rem;
+  text-align: center;
+  padding: 0.5rem;
+  background-color: #f1f3f5;
+  border-radius: 4px;
+  border: 1px solid #e0e0e0;
+}
+
+.result strong {
+  color: #333;
+}
+
+#result {
+  font-weight: 600;
+  color: #0066ff;
+}
+
+/* -------------------------------------------------
+ * Responsive adjustments
+ * ------------------------------------------------- */
+@media (max-width: 400px) {
+  .calculator {
+    padding: 1rem;
+  }
+
+  .buttons button {
+    flex-basis: 100%;
+  }
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator" role="application" aria-label="Basic calculator">
+        <!-- Display area showing the current input and the computed result -->
+        <div class="display">
+            <input type="text" id="calc-input" class="calc-input" placeholder="0" readonly aria-label="Current input">
+            <div id="calc-result" class="calc-result" aria-live="polite">Result: 0</div>
+        </div>
+
+        <!-- Keypad with numbers, operations and control buttons -->
+        <div class="keypad">
+            <!-- Row 1 -->
+            <button type="button" class="btn number" data-value="7">7</button>
+            <button type="button" class="btn number" data-value="8">8</button>
+            <button type="button" class="btn number" data-value="9">9</button>
+            <button type="button" class="btn operator" data-op="/">÷</button>
+
+            <!-- Row 2 -->
+            <button type="button" class="btn number" data-value="4">4</button>
+            <button type="button" class="btn number" data-value="5">5</button>
+            <button type="button" class="btn number" data-value="6">6</button>
+            <button type="button" class="btn operator" data-op="*">×</button>
+
+            <!-- Row 3 -->
+            <button type="button" class="btn number" data-value="1">1</button>
+            <button type="button" class="btn number" data-value="2">2</button>
+            <button type="button" class="btn number" data-value="3">3</button>
+            <button type="button" class="btn operator" data-op="-">−</button>
+
+            <!-- Row 4 -->
+            <button type="button" class="btn number" data-value="0">0</button>
+            <button type="button" class="btn decimal" data-value=".">.</button>
+            <button type="button" class="btn clear" id="clear">C</button>
+            <button type="button" class="btn operator" data-op="+">+</button>
+
+            <!-- Row 5 – Equals spans the full width -->
+            <button type="button" class="btn equals" id="equals">=</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
